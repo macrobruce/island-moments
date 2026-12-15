@@ -1,0 +1,862 @@
+[
+  {
+    "id": "01",
+    "zh": "潮聲記得回家的路",
+    "en": "The Tide Knows the Way Home",
+    "sub": "潮來潮往，愛帶我們回家",
+    "esub": "As tides turn, love leads us home.",
+    "story": "陶珠不見後，姊妹跟隨濱鳥在潮間帶尋找。潮水漸漲，姊姊牽妹妹回岸；妹妹在姊姊髮辮間找到陶珠，兩人在夕陽下相視而笑。",
+    "hook": "潮水漸漲，姊妹攜手尋找一枚珍貴的陶珠。",
+    "group": "海岸與島嶼",
+    "period": "潮間帶",
+    "poster": "assets/01/poster.webp",
+    "ending": "assets/01/ending.webp",
+    "shots": [
+      {
+        "n": "01",
+        "title": "潮退尋珠",
+        "caption": "潮退，心事未退",
+        "en": "The tide leaves; worry stays.",
+        "image": "assets/01/shot-01.webp"
+      },
+      {
+        "n": "02",
+        "title": "掌心空空",
+        "caption": "小小珍藏不見了",
+        "en": "A little treasure is lost.",
+        "image": "assets/01/shot-02.webp"
+      },
+      {
+        "n": "03",
+        "title": "牽手同行",
+        "caption": "有你，就不怕找",
+        "en": "With you, I can keep looking.",
+        "image": "assets/01/shot-03.webp"
+      },
+      {
+        "n": "04",
+        "title": "鳥影輕躍",
+        "caption": "小鳥踏過潮痕",
+        "en": "A bird steps through the tide.",
+        "image": "assets/01/shot-04.webp"
+      },
+      {
+        "n": "05",
+        "title": "沙上足跡",
+        "caption": "一步一步尋找",
+        "en": "One step, then another.",
+        "image": "assets/01/shot-05.webp"
+      },
+      {
+        "n": "06",
+        "title": "潮水漸近",
+        "caption": "潮來了，我們回家",
+        "en": "The tide says: go home.",
+        "image": "assets/01/shot-06.webp"
+      },
+      {
+        "n": "07",
+        "title": "攜手回岸",
+        "caption": "牽著手，向岸走",
+        "en": "Hand in hand, toward shore.",
+        "image": "assets/01/shot-07.webp"
+      },
+      {
+        "n": "08",
+        "title": "辮間微光",
+        "caption": "原來一直在身旁",
+        "en": "It was close all along.",
+        "image": "assets/01/shot-08.webp"
+      },
+      {
+        "n": "09",
+        "title": "失而復得",
+        "caption": "失去的，回來了",
+        "en": "What was lost returns.",
+        "image": "assets/01/shot-09.webp"
+      },
+      {
+        "n": "10",
+        "title": "潮聲相伴",
+        "caption": "有你，便是歸途",
+        "en": "With you, I am home.",
+        "image": "assets/01/shot-10.webp"
+      }
+    ],
+    "video": null
+  },
+  {
+    "id": "02",
+    "zh": "寫在風裡的名字",
+    "en": "A Name on the Wind",
+    "sub": "一聲呼喚，記住我是誰",
+    "esub": "A voice reminds me who I am.",
+    "story": "十七世紀中葉的西拉雅族少女練習以新學會的文字寫自己的名字；在家人陪伴下，她重新聆聽名字的聲音，完成書寫並與家人分享。",
+    "hook": "一聲溫柔的呼喚，陪伴少女寫下自己的名字。",
+    "group": "街巷與生活",
+    "period": "十七世紀中葉",
+    "poster": "assets/02/poster.webp",
+    "ending": "assets/02/ending.webp",
+    "shots": [
+      {
+        "n": "01",
+        "title": "窗邊習字",
+        "caption": "一個名字，輕落紙上",
+        "en": "A name waits on the page.",
+        "image": "assets/02/shot-01.webp"
+      },
+      {
+        "n": "02",
+        "title": "筆尖初落",
+        "caption": "筆尖試著說出我",
+        "en": "A pen begins to speak.",
+        "image": "assets/02/shot-02.webp"
+      },
+      {
+        "n": "03",
+        "title": "幾度遲疑",
+        "caption": "熟悉的聲音，好遠",
+        "en": "A familiar sound feels far away.",
+        "image": "assets/02/shot-03.webp"
+      },
+      {
+        "n": "04",
+        "title": "風吹紙頁",
+        "caption": "風吹過未竟的字",
+        "en": "Wind touches unfinished words.",
+        "image": "assets/02/shot-04.webp"
+      },
+      {
+        "n": "05",
+        "title": "門外呼喚",
+        "caption": "門外有人喚著我",
+        "en": "Someone calls my name.",
+        "image": "assets/02/shot-05.webp"
+      },
+      {
+        "n": "06",
+        "title": "並肩細語",
+        "caption": "聲音在彼此之間",
+        "en": "A name passes between us.",
+        "image": "assets/02/shot-06.webp"
+      },
+      {
+        "n": "07",
+        "title": "記住聲音",
+        "caption": "一句一音，慢慢來",
+        "en": "One sound at a time.",
+        "image": "assets/02/shot-07.webp"
+      },
+      {
+        "n": "08",
+        "title": "回到桌前",
+        "caption": "把聲音帶回紙上",
+        "en": "Carry the sound to the page.",
+        "image": "assets/02/shot-08.webp"
+      },
+      {
+        "n": "09",
+        "title": "名字成形",
+        "caption": "這一筆，寫下自己",
+        "en": "Here, I write myself.",
+        "image": "assets/02/shot-09.webp"
+      },
+      {
+        "n": "10",
+        "title": "名字隨風",
+        "caption": "名字有了溫柔回聲",
+        "en": "A name finds its echo.",
+        "image": "assets/02/shot-10.webp"
+      }
+    ],
+    "video": null
+  },
+  {
+    "id": "03",
+    "zh": "風箏越過茶香",
+    "en": "A Kite Above the Tea Leaves",
+    "sub": "手裡有茶香，心中有天空",
+    "esub": "Tea in our hands, sky in our hearts.",
+    "story": "十九世紀末大稻埕，茶行少女嚮往放風箏；三花貓被風箏吸引，回到茶行時碰開竹簾，茶葉被風吹散。母親與少女一同收拾，最後將風箏交回，少女在河岸放飛。",
+    "hook": "茶香與風箏之間，少女與母親一起拾回夢想。",
+    "group": "街巷與生活",
+    "period": "十九世紀末・大稻埕",
+    "poster": "assets/03/poster.webp",
+    "ending": "assets/03/ending.webp",
+    "shots": [
+      {
+        "n": "01",
+        "title": "茶行晨光",
+        "caption": "晨光落在茶香裡",
+        "en": "Morning settles into tea.",
+        "image": "assets/03/shot-01.webp"
+      },
+      {
+        "n": "02",
+        "title": "窗外風箏",
+        "caption": "窗外的夢，飛起了",
+        "en": "Dreams rise beyond the window.",
+        "image": "assets/03/shot-02.webp"
+      },
+      {
+        "n": "03",
+        "title": "悄悄摺紙",
+        "caption": "一張紙，藏著天空",
+        "en": "A page can hold the sky.",
+        "image": "assets/03/shot-03.webp"
+      },
+      {
+        "n": "04",
+        "title": "風箏初飛",
+        "caption": "一縷風，惹醒好奇",
+        "en": "A string awakens curiosity.",
+        "image": "assets/03/shot-04.webp"
+      },
+      {
+        "n": "05",
+        "title": "茶葉飛散",
+        "caption": "風來，茶葉都飛了",
+        "en": "The wind lifts the tea.",
+        "image": "assets/03/shot-05.webp"
+      },
+      {
+        "n": "06",
+        "title": "慌忙拾起",
+        "caption": "怕惹來一句責備",
+        "en": "Afraid of a harsh word.",
+        "image": "assets/03/shot-06.webp"
+      },
+      {
+        "n": "07",
+        "title": "一起收拾",
+        "caption": "你陪我慢慢收拾",
+        "en": "You help me make it right.",
+        "image": "assets/03/shot-07.webp"
+      },
+      {
+        "n": "08",
+        "title": "風箏歸手",
+        "caption": "忙完了，夢也還在",
+        "en": "The dream has waited.",
+        "image": "assets/03/shot-08.webp"
+      },
+      {
+        "n": "09",
+        "title": "奔向河岸",
+        "caption": "跟著風，奔向河岸",
+        "en": "Run where the wind goes.",
+        "image": "assets/03/shot-09.webp"
+      },
+      {
+        "n": "10",
+        "title": "風箏升空",
+        "caption": "茶香與夢，都在風裡",
+        "en": "Tea and dreams ride the wind.",
+        "image": "assets/03/shot-10.webp"
+      }
+    ],
+    "video": null
+  },
+  {
+    "id": "04",
+    "zh": "山裡的信",
+    "en": "A Letter Through the Mountains",
+    "sub": "山路再遠，心意會抵達",
+    "esub": "Across the mountains, love arrives.",
+    "story": "1930 年代山中車站，青年撿到孩子遺落的信並交還；孩子終於鼓起勇氣，親手遞給即將乘車離開的父親。",
+    "hook": "山中車站，一封信讓思念趕上出發的火車。",
+    "group": "山與聚落",
+    "period": "1930 年代・山中車站",
+    "poster": "assets/04/poster.webp",
+    "ending": "assets/04/ending.webp",
+    "shots": [
+      {
+        "n": "01",
+        "title": "山站晨霧",
+        "caption": "山霧輕輕醒來了",
+        "en": "The mountains wake in mist.",
+        "image": "assets/04/shot-01.webp"
+      },
+      {
+        "n": "02",
+        "title": "長椅上的信",
+        "caption": "一封信，靜靜等候",
+        "en": "A letter waits quietly.",
+        "image": "assets/04/shot-02.webp"
+      },
+      {
+        "n": "03",
+        "title": "發現信封",
+        "caption": "這封信，要交給誰",
+        "en": "Who is this letter for?",
+        "image": "assets/04/shot-03.webp"
+      },
+      {
+        "n": "04",
+        "title": "列車將行",
+        "caption": "汽笛將帶人遠行",
+        "en": "Soon the whistle will call.",
+        "image": "assets/04/shot-04.webp"
+      },
+      {
+        "n": "05",
+        "title": "猶豫的手",
+        "caption": "想說的話，還沒說",
+        "en": "Words wait to be spoken.",
+        "image": "assets/04/shot-05.webp"
+      },
+      {
+        "n": "06",
+        "title": "信回手中",
+        "caption": "有人替心意守候",
+        "en": "Someone kept it safe.",
+        "image": "assets/04/shot-06.webp"
+      },
+      {
+        "n": "07",
+        "title": "鼓起勇氣",
+        "caption": "小小勇氣，慢慢長大",
+        "en": "A little courage grows.",
+        "image": "assets/04/shot-07.webp"
+      },
+      {
+        "n": "08",
+        "title": "親手送出",
+        "caption": "把想念交到手中",
+        "en": "Place love in your hands.",
+        "image": "assets/04/shot-08.webp"
+      },
+      {
+        "n": "09",
+        "title": "列車入霧",
+        "caption": "揮手，讓思念同行",
+        "en": "A wave carries love along.",
+        "image": "assets/04/shot-09.webp"
+      },
+      {
+        "n": "10",
+        "title": "山路迴響",
+        "caption": "山很遠，心仍相連",
+        "en": "The mountains cannot part us.",
+        "image": "assets/04/shot-10.webp"
+      }
+    ],
+    "video": null
+  },
+  {
+    "id": "05",
+    "zh": "雨中的紙傘",
+    "en": "The Umbrella in the Rain",
+    "sub": "一把傘，為善意留一個位置",
+    "esub": "One umbrella, room for kindness.",
+    "story": "1940 年代南台灣客家聚落，少年為小狗遮雨時弄破借來的紙傘；老傘匠陪他以同色紙修補傘緣。",
+    "hook": "一把借來的紙傘，為雨中的小狗留一個位置。",
+    "group": "街巷與生活",
+    "period": "1940 年代・南台灣",
+    "poster": "assets/05/poster.webp",
+    "ending": "assets/05/ending.webp",
+    "shots": [
+      {
+        "n": "01",
+        "title": "雨落街巷",
+        "caption": "一場雨，落在街口",
+        "en": "Rain finds the street.",
+        "image": "assets/05/shot-01.webp"
+      },
+      {
+        "n": "02",
+        "title": "借傘回家",
+        "caption": "有人為他撐起天",
+        "en": "A kindness opens overhead.",
+        "image": "assets/05/shot-02.webp"
+      },
+      {
+        "n": "03",
+        "title": "屋簷小狗",
+        "caption": "雨中，還有個你",
+        "en": "Someone else is in the rain.",
+        "image": "assets/05/shot-03.webp"
+      },
+      {
+        "n": "04",
+        "title": "一起避雨",
+        "caption": "傘下留一點位置",
+        "en": "There is room beneath the rain.",
+        "image": "assets/05/shot-04.webp"
+      },
+      {
+        "n": "05",
+        "title": "傘面破口",
+        "caption": "一聲輕響，心也慌",
+        "en": "A small tear, a worried heart.",
+        "image": "assets/05/shot-05.webp"
+      },
+      {
+        "n": "06",
+        "title": "門前遲疑",
+        "caption": "做錯了，仍要回去",
+        "en": "Even mistakes can come home.",
+        "image": "assets/05/shot-06.webp"
+      },
+      {
+        "n": "07",
+        "title": "同桌修補",
+        "caption": "有人陪著補回來",
+        "en": "Together, we mend.",
+        "image": "assets/05/shot-07.webp"
+      },
+      {
+        "n": "08",
+        "title": "傘緣修好",
+        "caption": "細心補回一片晴",
+        "en": "Care mends a little sky.",
+        "image": "assets/05/shot-08.webp"
+      },
+      {
+        "n": "09",
+        "title": "雨後展傘",
+        "caption": "雨停，笑容也回來",
+        "en": "Rain fades; smiles return.",
+        "image": "assets/05/shot-09.webp"
+      },
+      {
+        "n": "10",
+        "title": "雨後同行",
+        "caption": "一起走向晴朗處",
+        "en": "Together, toward the light.",
+        "image": "assets/05/shot-10.webp"
+      }
+    ],
+    "video": null
+  },
+  {
+    "id": "06",
+    "zh": "銀幕升起的夜晚",
+    "en": "The Night the Screen Came Alive",
+    "sub": "把光分享，夜晚便有了星星",
+    "esub": "Share the light, and the night becomes full of stars.",
+    "story": "1960 年代農村露天電影之夜，少女帶弟弟和小黃狗前來，姐弟找到相鄰且都能看見銀幕的位置，與村民一同觀影。",
+    "hook": "夏夜的露天銀幕下，姐弟分享同一場電影。",
+    "group": "街巷與生活",
+    "period": "1960 年代・農村",
+    "poster": "assets/06/poster.webp",
+    "ending": "assets/06/ending.webp",
+    "shots": [
+      {
+        "n": "01",
+        "title": "夏夜將映",
+        "caption": "夏夜有光正等著",
+        "en": "A summer night awaits its light.",
+        "image": "assets/06/shot-01.webp"
+      },
+      {
+        "n": "02",
+        "title": "牽手入場",
+        "caption": "一起走向那束光",
+        "en": "Together, toward the light.",
+        "image": "assets/06/shot-02.webp"
+      },
+      {
+        "n": "03",
+        "title": "並肩落座",
+        "caption": "好位置留給彼此",
+        "en": "Two seats, one shared view.",
+        "image": "assets/06/shot-03.webp"
+      },
+      {
+        "n": "04",
+        "title": "銀幕前方",
+        "caption": "眼前的光剛剛好",
+        "en": "The view is clear for both.",
+        "image": "assets/06/shot-04.webp"
+      },
+      {
+        "n": "05",
+        "title": "放映啟動",
+        "caption": "一束光穿過夜色",
+        "en": "One beam crosses the night.",
+        "image": "assets/06/shot-05.webp"
+      },
+      {
+        "n": "06",
+        "title": "光落臉龐",
+        "caption": "光落在兩張笑臉",
+        "en": "Light finds two smiling faces.",
+        "image": "assets/06/shot-06.webp"
+      },
+      {
+        "n": "07",
+        "title": "一同驚嘆",
+        "caption": "驚喜在眼裡發亮",
+        "en": "Wonder lights their eyes.",
+        "image": "assets/06/shot-07.webp"
+      },
+      {
+        "n": "08",
+        "title": "笑聲相連",
+        "caption": "笑聲在夜裡相連",
+        "en": "Laughter travels through the night.",
+        "image": "assets/06/shot-08.webp"
+      },
+      {
+        "n": "09",
+        "title": "小狗相伴",
+        "caption": "連陪伴都有光了",
+        "en": "Even quiet company glows.",
+        "image": "assets/06/shot-09.webp"
+      },
+      {
+        "n": "10",
+        "title": "共享電影",
+        "caption": "有你夜晚更明亮",
+        "en": "With you, the night shines.",
+        "image": "assets/06/shot-10.webp"
+      }
+    ],
+    "video": null
+  },
+  {
+    "id": "07",
+    "zh": "海風裡的船",
+    "en": "A Boat in the Sea Breeze",
+    "sub": "慢慢學，愛就在身旁",
+    "esub": "Love stays close as we learn.",
+    "story": "1970 年代蘭嶼，一名達悟族少女想幫父親修船卻幫了倒忙；父親走到海邊教她磨木，父女重新並肩。",
+    "hook": "海風裡，父女一同修補木船，也重新靠近。",
+    "group": "海岸與島嶼",
+    "period": "1970 年代・蘭嶼",
+    "poster": "assets/07/poster.webp",
+    "ending": "assets/07/ending.webp",
+    "shots": [
+      {
+        "n": "01",
+        "title": "海岸晨光",
+        "caption": "海風輕拂舊船身",
+        "en": "Sea wind touches the boat.",
+        "image": "assets/07/shot-01.webp"
+      },
+      {
+        "n": "02",
+        "title": "好想幫忙",
+        "caption": "我也想幫你的忙",
+        "en": "Let me help you too.",
+        "image": "assets/07/shot-02.webp"
+      },
+      {
+        "n": "03",
+        "title": "木屑飛散",
+        "caption": "木屑飛得滿天都是",
+        "en": "Shavings scatter on the breeze.",
+        "image": "assets/07/shot-03.webp"
+      },
+      {
+        "n": "04",
+        "title": "一句制止",
+        "caption": "一句話，心沉下去",
+        "en": "A word makes her heart sink.",
+        "image": "assets/07/shot-04.webp"
+      },
+      {
+        "n": "05",
+        "title": "走向海邊",
+        "caption": "心事走進海風裡",
+        "en": "Her thoughts meet the sea breeze.",
+        "image": "assets/07/shot-05.webp"
+      },
+      {
+        "n": "06",
+        "title": "父親來了",
+        "caption": "有人靜靜坐身旁",
+        "en": "Someone sits beside her.",
+        "image": "assets/07/shot-06.webp"
+      },
+      {
+        "n": "07",
+        "title": "順著木紋",
+        "caption": "慢慢來，順著紋理",
+        "en": "Slowly, follow the grain.",
+        "image": "assets/07/shot-07.webp"
+      },
+      {
+        "n": "08",
+        "title": "學著耐心",
+        "caption": "小小雙手，慢慢學",
+        "en": "Small hands learn patiently.",
+        "image": "assets/07/shot-08.webp"
+      },
+      {
+        "n": "09",
+        "title": "掌心木片",
+        "caption": "掌心有了溫柔觸感",
+        "en": "A gentle warmth in her palm.",
+        "image": "assets/07/shot-09.webp"
+      },
+      {
+        "n": "10",
+        "title": "並肩望海",
+        "caption": "並肩，海就不再遠",
+        "en": "Side by side, the sea feels near.",
+        "image": "assets/07/shot-10.webp"
+      }
+    ],
+    "video": null
+  },
+  {
+    "id": "08",
+    "zh": "繡給明天的花",
+    "en": "Flowers for Tomorrow",
+    "sub": "你添一片葉，我的夢便開了花",
+    "esub": "You add a leaf, and my dream begins to bloom.",
+    "story": "1980 年代紡織家庭，少女想在布包繡花，卻先得完成工作。母親替她繡上一片葉子，兩人在工作後共同完成花朵。",
+    "hook": "一針一線之間，母女把小小的夢繡成花朵。",
+    "group": "街巷與生活",
+    "period": "1980 年代・紡織家庭",
+    "poster": "assets/08/poster.webp",
+    "ending": "assets/08/ending.webp",
+    "shots": [
+      {
+        "n": "01",
+        "title": "布包上的花",
+        "caption": "一朵花，等著盛開",
+        "en": "A flower waits to bloom.",
+        "image": "assets/08/shot-01.webp"
+      },
+      {
+        "n": "02",
+        "title": "未完的工作",
+        "caption": "夢想先等一會兒",
+        "en": "A dream must wait a while.",
+        "image": "assets/08/shot-02.webp"
+      },
+      {
+        "n": "03",
+        "title": "不情願的針",
+        "caption": "手在忙，心在花間",
+        "en": "Hands work; the heart wanders.",
+        "image": "assets/08/shot-03.webp"
+      },
+      {
+        "n": "04",
+        "title": "凌亂針腳",
+        "caption": "心亂了，線也亂了",
+        "en": "A restless heart tangles thread.",
+        "image": "assets/08/shot-04.webp"
+      },
+      {
+        "n": "05",
+        "title": "線軸滾動",
+        "caption": "一卷線，滾向理解",
+        "en": "A spool rolls toward understanding.",
+        "image": "assets/08/shot-05.webp"
+      },
+      {
+        "n": "06",
+        "title": "母親看見",
+        "caption": "她看見那朵小花",
+        "en": "She sees the little flower.",
+        "image": "assets/08/shot-06.webp"
+      },
+      {
+        "n": "07",
+        "title": "以為要拆",
+        "caption": "以為花朵留不住",
+        "en": "Will the flower disappear?",
+        "image": "assets/08/shot-07.webp"
+      },
+      {
+        "n": "08",
+        "title": "添上一葉",
+        "caption": "原來你也懂這朵花",
+        "en": "You understand this flower too.",
+        "image": "assets/08/shot-08.webp"
+      },
+      {
+        "n": "09",
+        "title": "燈下並肩",
+        "caption": "燈下，我們一起忙",
+        "en": "Together beneath the light.",
+        "image": "assets/08/shot-09.webp"
+      },
+      {
+        "n": "10",
+        "title": "花朵完成",
+        "caption": "一起讓夢開成花",
+        "en": "Together, we help dreams bloom.",
+        "image": "assets/08/shot-10.webp"
+      }
+    ],
+    "video": null
+  },
+  {
+    "id": "09",
+    "zh": "山上的那一道聲音",
+    "en": "A Voice Across the Mountains",
+    "sub": "你唱的那一句，讓我找到回家的路",
+    "esub": "Your song becomes my way home.",
+    "story": "1990 年代東部阿美族部落，青年和祖母發現舊錄音機，聽見祖母年輕時的族語歌聲，青年鼓起勇氣與她一起唱。",
+    "hook": "一台舊錄音機，喚回祖母年輕時的歌聲。",
+    "group": "山與聚落",
+    "period": "1990 年代・台灣東部",
+    "poster": "assets/09/poster.webp",
+    "ending": "assets/09/ending.webp",
+    "shots": [
+      {
+        "n": "01",
+        "title": "回到庭院",
+        "caption": "山風，帶我回來了",
+        "en": "The mountain wind brings me home.",
+        "image": "assets/09/shot-01.webp"
+      },
+      {
+        "n": "02",
+        "title": "整理舊物",
+        "caption": "舊物藏著舊時光",
+        "en": "Old things keep old days.",
+        "image": "assets/09/shot-02.webp"
+      },
+      {
+        "n": "03",
+        "title": "發現錄音機",
+        "caption": "盒子裡有一段聲音",
+        "en": "A voice waits in a box.",
+        "image": "assets/09/shot-03.webp"
+      },
+      {
+        "n": "04",
+        "title": "按下播放",
+        "caption": "輕輕按下那一年",
+        "en": "Press play on another time.",
+        "image": "assets/09/shot-04.webp"
+      },
+      {
+        "n": "05",
+        "title": "年輕的歌聲",
+        "caption": "年輕的她，唱回來",
+        "en": "Her younger voice returns.",
+        "image": "assets/09/shot-05.webp"
+      },
+      {
+        "n": "06",
+        "title": "邀你一起",
+        "caption": "她說，一起唱吧",
+        "en": "Come sing with me.",
+        "image": "assets/09/shot-06.webp"
+      },
+      {
+        "n": "07",
+        "title": "庭院晚風",
+        "caption": "晚風坐在我們身旁",
+        "en": "Evening settles beside us.",
+        "image": "assets/09/shot-07.webp"
+      },
+      {
+        "n": "08",
+        "title": "試著開口",
+        "caption": "把陌生唱成熟悉",
+        "en": "Let the unfamiliar become a song.",
+        "image": "assets/09/shot-08.webp"
+      },
+      {
+        "n": "09",
+        "title": "笑聲相接",
+        "caption": "唱錯也沒關係呀",
+        "en": "It is all right to miss a note.",
+        "image": "assets/09/shot-09.webp"
+      },
+      {
+        "n": "10",
+        "title": "歌隨山風",
+        "caption": "一句歌，兩代同行",
+        "en": "One song carries two voices.",
+        "image": "assets/09/shot-10.webp"
+      }
+    ],
+    "video": null
+  },
+  {
+    "id": "10",
+    "zh": "留一盞燈給海",
+    "en": "A Light for the Sea",
+    "sub": "讓燈亮著，讓愛帶我回家",
+    "esub": "Leave a light on; let love lead me home.",
+    "story": "女子回到已故父親留下的海邊老屋，和橘貓一起發現童年紙條與紙船。鄰居陪她換上燈泡，她將紙船放回窗邊，為自己留一盞燈。",
+    "hook": "回到海邊老屋，一盞燈照亮想念與歸途。",
+    "group": "海岸與島嶼",
+    "period": "當代・台灣東海岸",
+    "poster": "assets/10/poster.webp",
+    "ending": "assets/10/ending.webp",
+    "shots": [
+      {
+        "n": "01",
+        "title": "回到海邊",
+        "caption": "海風認得歸來的人",
+        "en": "The sea knows who returns.",
+        "image": "assets/10/shot-01.webp"
+      },
+      {
+        "n": "02",
+        "title": "窗邊橘貓",
+        "caption": "窗邊有個小小身影",
+        "en": "A small face waits at the window.",
+        "image": "assets/10/shot-02.webp"
+      },
+      {
+        "n": "03",
+        "title": "打開老屋",
+        "caption": "塵封的光，慢慢醒",
+        "en": "Old light wakes slowly.",
+        "image": "assets/10/shot-03.webp"
+      },
+      {
+        "n": "04",
+        "title": "壞掉的燈",
+        "caption": "這盞燈，暫時睡著",
+        "en": "The light is sleeping.",
+        "image": "assets/10/shot-04.webp"
+      },
+      {
+        "n": "05",
+        "title": "抽屜記憶",
+        "caption": "他的筆，記得我長大",
+        "en": "His hand remembers me growing.",
+        "image": "assets/10/shot-05.webp"
+      },
+      {
+        "n": "06",
+        "title": "紙船未遠",
+        "caption": "小紙船，還在等我",
+        "en": "The little boat still waits.",
+        "image": "assets/10/shot-06.webp"
+      },
+      {
+        "n": "07",
+        "title": "安靜想念",
+        "caption": "想念在屋裡坐下",
+        "en": "Longing sits beside her.",
+        "image": "assets/10/shot-07.webp"
+      },
+      {
+        "n": "08",
+        "title": "鄰居來訪",
+        "caption": "有人帶來一點光",
+        "en": "Someone brings a little light.",
+        "image": "assets/10/shot-08.webp"
+      },
+      {
+        "n": "09",
+        "title": "一盞燈亮",
+        "caption": "燈亮了，心也暖了",
+        "en": "The light returns, and warmth.",
+        "image": "assets/10/shot-09.webp"
+      },
+      {
+        "n": "10",
+        "title": "留燈給海",
+        "caption": "留一盞燈，等自己",
+        "en": "A light awaits my return.",
+        "image": "assets/10/shot-10.webp"
+      }
+    ],
+    "video": null
+  }
+]
